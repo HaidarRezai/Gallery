@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Lalezar&family=Noto+Naskh+Arabic:wght@400..700&display=swap');
+
+@font-face {
+    font-family: test;
+    src: url(./../fonts/Iranian\ Sans.ttf);
+}
+
+
+body{
+    background-color: #f3f3f3;
+    font-family: test;
+    direction: rtl;
+}
+
+.cover{
+    width:70%;
+    margin: auto;
+}
+.cover .cart{
+    background-color: white;
+    padding: 20px;
+    overflow-x: auto;
+}
+.cart h1{
+    color: rgb(4, 119, 125);
+    border-bottom: 1px solid gray;
+    direction: rtl;
+    font-family: "Lalezar", sans-serif;
+;
+    /* unicode-bidi: bidi-override; */
+}
+.cart p{
+    text-align: justify;
+    color: rgb(4, 119, 125);
+    direction: rtl;
+    text-align-last: center;
+    text-transform: capitalize;
+    /* text-indent: 0px; */
+    letter-spacing: 1px;
+    font-size: small;
+    font-weight: bolder;
+    /* text-shadow: 8px 5px 10px; */
+}
+
+img{
+    vertical-align: text-bottom;
+}
+
+.icons{
+    border-top: 1px solid gray;
+    padding-top: 10px;
+    margin: 20px 0;
+    display: flex;
+    gap: 20px;
+}
+
+.icons i{
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    background-color: rgb(4, 119, 125);
+    padding: 2px 8px;
+    font-size: small;
+    border-radius: 4px;
+    box-shadow: 0px 0px 5px 0px rgb(4, 119, 125);
+}
+.icons i:hover{
+    background-color: rgb(4, 119, 125,0.8);
+    box-shadow: 0px 0px 5px 0px rgb(4, 119, 125,0.8);
+}   
+
+.user{
+    background-color: rgb(47, 171, 132);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0px 0px 5px 0px rgb(4, 119, 125);
+}
+.user img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.profile{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+.user i{
+    color: white;
+    font-size: 20px;
+}
+.cover-profile{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.info-user{
+    line-height: 1;
+}
+small{
+    font-family: "Lalezar", sans-serif;
+    color: rgb(4, 119, 125);
+    display: block;
+}
+.post{
+    font-size: 10px;
+}
+
+
+.btn{
+    text-decoration: none;
+    color:rgb(58, 58, 58);
+    background-image: linear-gradient(to right, #e1ff00, #92fe9d);
+    border-radius: 20px;
+    padding: 1px;
+    display: inline-block;
+    box-shadow: 0px 0px 5px 0px rgb(4, 119, 125);
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    width: fit-content;
+    transition: all 0.3s ease;
+}
+.btn:hover{
+    background-image: linear-gradient(to right, #92fe9d, #e1ff00);
+    box-shadow: 0px 0px 10px 0px rgb(4, 119, 125);
+    transform: scale(1.02);
+}
+.btn:hover .icon-btn{
+    transition: all 250ms ease;
+    transform: rotate(45deg);
+}
+.icon-btn{
+    background-color: rgb(4, 119, 125);
+    padding: 4px;
+    border-radius: 50%;
+    color: white;
+}
+.btn span{
+    padding: 0px 8px;
+}
+nav{
+    position: sticky;
+    top:0;
+}
+nav ul{
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    box-shadow: 0px 0px 5px 0px rgb(4, 119, 125);
+}
+nav ul li{
+    background-color: rgb(4, 119, 125);
+    padding: 4px 10px;
+    list-style-type: none;
+    border-radius: 10px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+
+.cart ul{
+    list-style-image: url(./../images/computer.jpg);
+    list-style-position: inside;
+}
+.cart ul li{
+    color: rgb(4, 119, 125);
+    font-weight: bolder;
+}
+.cover{
+    position: relative;
+    z-index: -19;
+    top: 150px;
+}
+
+table{
+    margin: 30px auto;
+    border: 1px solid rgb(4, 119, 125);
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+table thead tr{
+    background-color: rgb(4, 119, 125);
+    color: white;
+}
+
+table tbody tr td{
+    color: rgb(4, 119, 125);
+    border-top: 1px solid rgb(4, 119, 125);
+    transition: all 0.3s ease;
+
+}
+
+table tbody tr:hover{
+    background-color: rgb(4, 119, 125,0.1);
+    transform: scale(1.01);
+    /* font-size: large; */
+}
+
+table tbody tr:nth-child(even){
+    background-color: rgb(4, 119, 125,0.1);
+}
+
+table tbody tr td img{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+
+.arrow{
+    background-color: rgb(4, 119, 125);
+    width: 40px;
+    height: 40px;
+    font-size: 30px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 5px 0px rgb(4, 119, 125);
+    display: flex;
+    color:aliceblue;
+    justify-content: center;
+    align-items: center;
+
+
+
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}
+
+.arrow a{
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,166 @@
+body{
+    background-color: #f3f3f3;
+    padding: 0;
+    margin: 0;
+}
+
+.cover{
+    width: 50%;
+    margin: auto;
+}
+.content{
+    overflow: hidden;
+    background-color: white;
+    padding: 20px;
+    height: 400px;
+    box-shadow: 2px 2px 5px #888888;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items:center;
+}
+
+
+img{
+    position: fixed;
+    width: 50%;
+    opacity:0.5;
+}
+
+img:hover{
+    opacity: 1;
+}
+/* ------------------ start header ------------------ */
+header{
+    background-color: white;
+    box-shadow: 2px 2px 10px 1px gray;
+    position: sticky;
+    z-index: 1000   ;
+    top:0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+}
+
+.test{
+    color: green;
+}
+
+.pc ul{
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}
+
+.pc ul li a{
+    color: black;
+    text-decoration: none;
+
+}
+.phone{
+    display: none;
+}
+
+.close{
+    top: -500px;
+}
+.open{
+    top: 0;
+}
+.bx-x{
+    display: none;
+}
+
+.sup_menu{
+    display: none !important;
+    border: 1px solid rgb(218, 218, 218);
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+    position: fixed;
+    background-color: white;
+}
+.news:hover .sup_menu{
+    display: flex !important;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input{
+    padding: 4px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px gray;
+    border:1px solid gray;
+    font-size: 1cm;
+}
+
+input[type="file"]{
+    background-color: green;
+    color: white;
+}
+
+
+
+p{
+    color: red;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:700px) {
+    
+    .cover{
+        width: 100%;
+        margin: auto;
+    }
+
+    .pc{
+        position: fixed;
+        background-color: white;
+        width: 100%;
+        left: 0;
+        box-shadow: 3px 4px 10px 1px gray;
+    }
+    .pc ul{
+        flex-direction: column;
+        text-align: center;
+    }
+    nav.phone{
+        display: block;
+    }
+    .bx-x{
+        display:block;
+        position: absolute;
+        top: 30px;
+        right: 30px;
+        background-color: greenyellow;
+        color: white;
+        border-radius: 50%;
+        padding: 4px;
+        box-shadow: 2px 2px 8px gray;
+    }
+}
+
+/* ------------------ end header ------------------ */
+
+

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/style5.css">
+</head>
+<body>
+    <div class="cover_popup" id="cover_popup" onclick="hidden_window()">
+        <div class="popup_windows">
+            <div class="header"><h1>Windows for test</h1></div>
+            <div class="main">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora sed iusto, ab similique veniam perspiciatis numquam suscipit a error? Fuga voluptatem expedita officia. Libero itaque quae dolores aliquid illo molestias.</p>
+            </div>
+            <div class="footer">
+                <button onclick="hidden_window()">Cancel</button>
+                <button onclick="hidden_window()">OK</button>
+            </div>
+            
+        </div>
+    </div>
+    <div class="container">
+        <button onclick="show_winow()">Show Window</button>
+        <div class="one">1</div>
+        <div class="two">2</div>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ex, fugiat nostrum fugit dolor et eos molestias quas sequi totam beatae omnis dolorum voluptatibus labore quasi libero? Nulla, quia architecto? Esse?
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus, saepe dignissimos eum sit minima commodi quis odit, itaque, molestias aperiam voluptatem numquam delectus eaque veritatis cumque sed consectetur. Rerum, unde.</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus, saepe dignissimos eum sit minima commodi quis odit, itaque, molestias aperiam voluptatem numquam delectus eaque veritatis cumque sed consectetur. Rerum, unde.</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus, saepe dignissimos eum sit minima commodi quis odit, itaque, molestias aperiam voluptatem numquam delectus eaque veritatis cumque sed consectetur. Rerum, unde.</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus, saepe dignissimos eum sit minima commodi quis odit, itaque, molestias aperiam voluptatem numquam delectus eaque veritatis cumque sed consectetur. Rerum, unde.</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus, saepe dignissimos eum sit minima commodi quis odit, itaque, molestias aperiam voluptatem numquam delectus eaque veritatis cumque sed consectetur. Rerum, unde.</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus, saepe dignissimos eum sit minima commodi quis odit, itaque, molestias aperiam voluptatem numquam delectus eaque veritatis cumque sed consectetur. Rerum, unde.</p>
+    </div>
+</body>
+
+<script>
+    function hidden_window(){
+        document.getElementById("cover_popup").style.display="none"
+    }
+    function show_winow(){
+        document.getElementById("cover_popup").style.display="flex"
+    }
+</script>
+</html>

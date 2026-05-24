@@ -1,0 +1,58 @@
+body{
+    background-color: #f3f3f3; 
+ 
+}
+.cover{
+    border: 1px solid black;
+    background-image: url(./../images/4k_Wallpaper/Jowhareh_galleries_5_poste_3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 600px;
+    margin: auto;
+    width: 50%;
+}
+
+@keyframes test {
+    25%{
+        border-bottom: 20px double rgb(121, 247, 90);
+    }
+    50%{
+        border-left: 20px double rgb(121, 247, 90);
+    }
+    75%{
+        border-top: 20px double rgb(121, 247, 90);
+    }
+    100%{
+        border-right: 20px double rgb(121, 247, 90);
+    }
+}
+.cart{
+    height: 200px;
+    width: 200px;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(4px);
+    border-bottom: 20px double rgb(121, 247, 90);
+
+    animation-name: test;
+    animation-duration: 500ms;
+    animation-iteration-count: infinite;
+}
+
+/* 
+
+rgb
+red green blue
+
+0-255
+0-255
+0-255
+
+rgb(255,255,255)
+
+rgba(0,0,0,)
+
+
+*/

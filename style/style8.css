@@ -1,0 +1,100 @@
+body{
+    background-color: #f3f3f3;
+}
+
+
+.cover{
+    width: 70%;
+    margin: auto;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;    
+}
+
+.cart{
+    height: 200px;
+    width: 300px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+
+.cart .header-cart{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.cart .header-cart h1{
+    font-size: 25px;
+}
+.cart .header-cart i{
+    font-size: 25px;
+    color: white;
+    padding: 4px;
+    border-radius: 50%;
+}
+
+.cart .footer-cart{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cart .main-cart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.good{
+    color: green;
+}
+
+.text-white{
+    color: white;
+}
+.incom-bg{
+    background-color: green;
+}
+.incom-bs{
+    box-shadow: 1px 1px 4px greenyellow;
+}
+
+.bad{
+    color: red;
+}
+.export-bg{
+    background-color: red;
+}
+.export-bs{
+    box-shadow: 1px 1px 4px rgb(246, 135, 72);
+}
+
+
+.result{
+    color: blue;
+}
+.result-bg{
+    background-color: blue;
+}
+.result-bs{
+    box-shadow: 1px 1px 4px rgb(72, 127, 246);
+}
+
+
+
+
+.cart:nth-child(1){
+    background-image: linear-gradient(rgb(204, 241, 204),rgb(4, 110, 4)) ;
+    box-shadow: 4px 2px 10px 1px rgba(176, 245, 80, 0.604);
+}
+
+.cart:nth-child(2){
+    background-image: linear-gradient(rgb(241, 208, 204),rgb(110, 4, 4)) ;
+    box-shadow: 4px 2px 10px 1px rgba(245, 80, 80, 0.604);
+}
+
+.cart:nth-child(3){
+    background-image: linear-gradient(rgb(204, 211, 241),rgb(4, 15, 110)) ;
+    box-shadow: 4px 2px 10px 1px rgba(80, 94, 245, 0.604);
+}

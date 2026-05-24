@@ -1,0 +1,62 @@
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.one{
+    background-color: greenyellow;
+    width: 100px;
+    height: 100px;
+    display:inline-block;
+    /* 
+    display: block inline none inline-block
+
+    */
+}
+.two{
+    background-color: lightcoral;
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+
+.cover_popup{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+.popup_windows{
+    width: 40%;
+    height: 20rem;
+    /* 
+        cm
+        mm
+        px
+        pc
+        rem 1 == 10px
+        %
+        vh
+        vw
+
+    */
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/style6.css">
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <header>
+        <nav id="pc" class="pc close">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Home</a></li>
+                <li class="news">
+                    <a href="#">News</a>
+                    <ul class="sup_menu">
+                        <li><a href="#">Sport</a></li>
+                        <li><a href="#">Sport</a></li>
+                        <li><a href="#">Sport</a></li>
+                        <li><a href="#">Sport</a></li>
+                        <li><a href="#">Sport</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Home</a></li>
+            </ul>
+            <i class="bx bx-x" onclick="closeMenu()"></i>
+        </nav>
+        <nav class="phone">
+            <i class="bx bx-menu-closer" onclick="openMenu()"></i>
+        </nav>
+    </header>
+
+    <div class="cover">
+      <p class="test">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloremque temporibus quae dignissimos accusamus veniam, tenetur repudiandae consequatur quas ad, doloribus laudantium. Quia illum corporis cumque ipsam blanditiis, asperiores recusandae commodi.</p>
+    </div>
+
+    <script>
+       function openMenu() {
+        const element = document.getElementById("pc");
+        if (element) {
+            element.classList.remove("close");
+            element.classList.add("open");
+        }
+        }
+
+        function closeMenu() {
+        const element = document.getElementById("pc");
+        if (element) {
+            element.classList.remove("open");
+            element.classList.add("close");
+        }
+        }
+    </script>
+</body>
+</html>
